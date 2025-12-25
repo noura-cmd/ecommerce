@@ -1,0 +1,87 @@
+/* 1. استدعاء الخطوط من جوجل */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@400;700&family=Space+Grotesk:wght@500;700&family=Readex+Pro:wght@300;500;700&display=swap');
+
+/* 2. استدعاء مكتبة تايلوند */
+@import "tailwindcss";
+
+
+
+/* 3. تعريف الثيم الخاص بك */
+
+:root {
+  /* ألوان الصورة الأولى (Sienne 🌿) */
+  
+  /* الأخضر المزرق / Teal */
+  --sienne-teal: #5c8382;
+  
+  /* الأخضر العشبي / Sage Green */
+  --sienne-green: #8da37e;
+  
+  /* البني الرمادي / Earthy Taupe */
+  --sienne-taupe: #9b8a78;
+  
+  /* البرتقالي الآجري / Terracotta */
+  --sienne-terracotta: #b95d3c;
+  
+  /* الوردي الخشبي / Dusty Rose */
+  --sienne-pink: #d6a4a4;
+
+
+  /* --------------------------------------- */
+
+  /* ألوان الصورة الثانية (Terra Nova 🏨) */
+  
+  /* الأخضر الزيتوني الغامق / Deep Olive */
+  --terra-dark-olive: #3d4627;
+  
+  /* الأخضر العسكري المتوسط / Military Green */
+  --terra-med-green: #5b6342;
+  
+  /* البرتقالي المحروق / Burnt Orange */
+  --terra-burnt-orange: #a8542c;
+  
+  /* البني الطيني / Clay Brown */
+  --terra-clay: #9c6c44;
+  
+  /* الأصفر الخردلي / Mustard Gold */
+  --terra-mustard: #d19e4b;
+  
+  /* البيج المصفر (لون الأيقونات) / Muted Yellow */
+  --terra-pale-gold: #d8ac66;
+
+  /* --------------------------------------- */
+
+  /* ألوان الخلفيات والنصوص (Extra) */
+  
+  /* لون الخلفية الكريمي العام / Background Cream */
+  --bg-cream: #f5ead2;
+  
+  /* لون النص البني الداكن / Dark Text */
+  --text-dark-brown: #4d2a1a;
+  
+  /* الأبيض العتيق / Off White */
+  --off-white: #fdfaf3;
+  
+  
+  /* ربط الأسماء بالخطوط المستوردة */
+  --font-display: "Playfair Display", serif;
+  --font-modern: "Space Grotesk", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-arabic: "Readex Pro", sans-serif;
+
+}
+
+/* 4. إعدادات المتصفح الأساسية */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+body {
+  font-family: var(--font-display);
+  color: var(--color-dark);
+  /* background-color: #ffffff;  */
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased; /* لجعل الخطوط أنعم على الشاشة */
+}
